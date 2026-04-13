@@ -33,7 +33,7 @@
 <style>
 	.empty {
 		margin: 2rem 0 0;
-		color: rgba(15, 28, 46, 0.6);
+		color: rgba(237, 247, 255, 0.68);
 	}
 
 	.grid {
@@ -44,10 +44,10 @@
 
 	.card {
 		overflow: hidden;
-		border-radius: 20px;
-		border: 1px solid rgba(0, 0, 0, 0.08);
-		background: #ffffff;
-		box-shadow: 0 16px 36px rgba(0, 0, 0, 0.08);
+		border-radius: 8px;
+		border: 1px solid rgba(99, 179, 237, 0.22);
+		background: linear-gradient(180deg, rgba(8, 47, 92, 0.86), rgba(1, 10, 24, 0.94));
+		box-shadow: 0 18px 38px rgba(0, 0, 0, 0.34);
 	}
 
 	img {
@@ -59,6 +59,7 @@
 
 	.content {
 		padding: 1rem;
+		color: #edf7ff;
 	}
 
 	h2 {
@@ -68,7 +69,7 @@
 
 	p {
 		margin: 0 0 0.9rem;
-		color: rgba(15, 28, 46, 0.6);
+		color: rgba(142, 232, 255, 0.72);
 	}
 
 	dl {
@@ -81,10 +82,11 @@
 		font-size: 0.74rem;
 		text-transform: uppercase;
 		letter-spacing: 0.08em;
-		color: rgba(15, 28, 46, 0.4);
+		color: rgba(237, 247, 255, 0.46);
 	}
 
 	dd {
 		margin: 0.2rem 0 0;
+		color: rgba(237, 247, 255, 0.86);
 	}
 </style>

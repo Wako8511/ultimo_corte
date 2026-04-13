@@ -12,7 +12,7 @@
 
 <style>
 	:global(html) {
-		color-scheme: light;
+		color-scheme: dark;
 	}
 
 	:global(body) {
@@ -20,9 +20,10 @@
 		font-family:
 			Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 		background:
-			radial-gradient(circle at top, rgba(78, 205, 196, 0.12), transparent 35%),
-			linear-gradient(180deg, #ffffff 0%, #f4f7fb 100%);
-		color: #0f1c2e;
+			radial-gradient(circle at 20% 0%, rgba(21, 101, 192, 0.34), transparent 32rem),
+			radial-gradient(circle at 80% 12%, rgba(0, 188, 212, 0.18), transparent 26rem),
+			linear-gradient(180deg, #02050c 0%, #071528 48%, #000000 100%);
+		color: #edf7ff;
 		min-height: 100vh;
 	}
 
